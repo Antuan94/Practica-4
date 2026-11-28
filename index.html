@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MurciaGram – Patrimonio de la Región de Murcia</title>
+
+  <!-- Meta-etiquetas SEO y Open Graph (Requisito A) -->
+  <meta name="robots" content="index, follow">
+  <meta name="description" content="MurciaGram: plataforma visual estilo Pinterest que promociona el patrimonio histórico, natural y gastronómico de los municipios de la Región de Murcia">
+  <meta property="og:title" content="MurciaGram – Región de Murcia">
+  <meta property="og:description" content="Galería interactiva de patrimonio murciano estilo Pinterest">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/portada-desktop.jpg">
+  <meta property="og:url" content="https://murciagram.example.com">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- CABECERA (Requisito A) -->
+  <header class="main-header">
+    <div class="header-logo">
+      <h1>MurciaGram</h1>
+    </div>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="#discipulos" class="active">Discípulos</a></li>
+        <li><a href="#milagros">Milagros</a></li>
+        <li><a href="#ensenanzas">Enseñanzas</a></li>
+        <li><a href="#lugares">Escenarios</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- MENÚ LATERAL DE NAVEGACIÓN POR SECCIONES (Requisito A) -->
+  <aside class="sidebar">
+    <h2>Secciones</h2>
+    <ul class="filter-list">
+      <li><a href="#discipulos" class="filter-btn">Discípulos</a></li>
+      <li><a href="#milagros" class="filter-btn">Milagros</a></li>
+      <li><a href="#ensenanzas" class="filter-btn">Enseñanzas</a></li>
+      <li><a href="#lugares" class="filter-btn">Galilea y Judea</a></li>
+    </ul>
+  </aside>
+
+  <!-- CONTENIDO PRINCIPAL ORGANIZADO POR SECCIONES (Requisito A) -->
+  <main class="gallery-container">
+
+    <!-- SECCIÓN 1: DISCÍPULOS MURCIANOS -->
+    <section id="discipulos" class="gallery-section">
+      <h2 class="section-title">Discípulos murcianos</h2>
+      <div class="section-grid">
+
+        <article class="card">
+          <div class="card-media">
+            <picture>
+              <source media="(max-width: 600px)" srcset="assets/img/abrazo-mobile.jpg">
+              <img src="assets/img/abrazo-desktop.jpg" alt="Simón Pedro" loading="lazy">
+            </picture>
+            <div class="overlay">
+              <div class="overlay-info">
+                <h3>Simón Pedro</h3>
+                <p>"El pescador llamado a ser pescador de hombres."</p>
+              </div>
+              <div class="overlay-actions">
+                <button class="like-btn" title="Me gusta" aria-label="Me gusta">❤️</button>
+                <a href="#" target="_blank" rel="noopener noreferrer" class="link-btn" title="Sitio oficial de Murcia">🔗</a>
+              </div>
+            </div>
+          </div>
+          <div class="card-content">
+            <h2>Simón Pedro</h2>
+            <p>Patrón de la ciudad de Murcia y apóstol fundamental.</p>
+            <label class="toggle-action-label">
+              <input type="checkbox" class="permanent-toggle-input">
+              <span class="action-btn">Guardar en Tablero</span>
+            </label>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">
+            <picture>
+              <source media="(max-width: 600px)" srcset="assets/img/portada-2-mobile.jpg">
+              <img src="assets/img/portada-2-desktop.jpg" alt="María Magdalena" loading="lazy">
+            </picture>
+            <div class="overlay">
+              <div class="overlay-info">
+                <h3>María Magdalena</h3>
+                <p>"Yo era de una manera, y ahora soy completamente diferente."</p>
+              </div>
+              <div class="overlay-actions">
+                <button class="like-btn" title="Me gusta" aria-label="Me gusta">❤️</button>
+                <a href="#" target="_blank" rel="noopener noreferrer" class="link-btn" title="Sitio oficial de Murcia">🔗</a>
+              </div>
+            </div>
+          </div>
+          <div class="card-content">
+            <h2>María Magdalena</h2>
+            <p>Transformación y redención en la historia murciana.</p>
+            <label class="toggle-action-label">
+              <input type="checkbox" class="permanent-toggle-input">
+              <span class="action-btn">Guardar en Tablero</span>
+            </label>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">
+            <picture>
+              <source media="(max-width: 600px)" srcset="assets/img/jesus-mobile.jpg">
+              <img src="assets/img/jesus-desktop.jpg" alt="Jesús de Nazaret" loading="lazy">
+            </picture>
+            <div class="overlay">
+              <div class="overlay-info">
+                <h3>Jesús de Nazaret</h3>
+                <p>"Sígueme." El Maestro rodeado de sus seguidores.</p>
+              </div>
+              <div class="overlay-actions">
+                <button class="like-btn" title="Me gusta" aria-label="Me gusta">❤️</button>
+                <a href="#" target="_blank" rel="noopener noreferrer" class="link-btn" title="Sitio oficial de Murcia">🔗</a>
+              </div>
+            </div>
+          </div>
+          <div class="card-content">
+            <h2>El Maestro</h2>
+            <p>La mirada cercana del Maestro itinerante.</p>
+            <label class="toggle-action-label">
+              <input type="checkbox" class="permanent-toggle-input">
+              <span class="action-btn">Guardar en Tablero</span>
+            </label>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">
+            <picture>
+              <source media="(max-width: 600px)" srcset="assets/img/andres-mobile.jpg">
+              <img src="assets/img/andres-desktop.jpg" alt="Andrés el apóstol" loading="lazy">
+            </picture>
+            <div class="overlay">
+              <div class="overlay-info">
+                <h3>Andrés el apóstol</h3>
+                <p>El hermano de Simón Pedro y primer discípulo.</p>
+              </div>
+              <div class="overlay-actions">
+                <button class="like-btn" title="Me gusta" aria-label="Me gusta">❤️</button>
+                <a href="#" target="_blank" rel="noopener noreferrer" class="link-btn" title="Sitio oficial de Murcia">🔗</a>
+              </div>
+            </div>
+          </div>
+          <div class="card-content">
+            <h2>Andrés el apóstol</h2>
+            <p>Entusiasmo y esperanza en la llegada del Mesías.</p>
+            <label class="toggle-action-label">
+              <input type="checkbox" class="permanent-toggle-input">
+              <span class="action-btn">Guardar en Tablero</span>
+            </label>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">
+            <picture>
+              <source media="(max-width: 600px)" srcset="assets/img/hijos-del-trueno-mobile.jpg">
+              <img src="assets/img/hijos-del-trueno-desktop.jpg" alt="Santiago y Juan" loading="lazy">
+            </picture>
+            <div class="overlay">
+              <div class="overlay-info">
+                <h3>Santiago y Juan</h3>
+                <p>Los Hijos del Trueno acompañando al Maestro.</p>
+              </div>
+              <div class="overlay-actions">
+                <button class="like-btn" title="Me gusta" aria-label="Me gusta">❤️</button>
+                <a href="#" target="_blank" rel="noopener noreferrer" class="link-btn" title="Sitio oficial de Murcia">🔗</a>
+              </div>
+            </div>
+          </div>
+          <div class="card-content">
+            <h2>Hijos del Trueno</h2>
+            <p>Pasión y fidelidad de los hermanos Zebedeo.</p>
+            <label class="toggle-action-label">
+              <input type="checkbox" class="permanent-toggle-input">
+              <span class="action-btn">Guardar en Tablero</span>
+            </label>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">
+            <picture>
+              <source media="(max-width: 600px)" srcset="assets/img/recaudador-mobile.jpg">
+              <img src="assets/img/recaudador-desktop.jpeg" alt="Mateo el recaudador" loading="lazy">
+            </picture>
+            <div class="overlay">
+              <div class="overlay-info">
+                <h3>Mateo</h3>
+                <p>De cobrador de impuestos a seguidor del Maestro.</p>
+              </div>
+              <div class="overlay-actions">
+                <button class="like-btn" title="Me gusta" aria-label="Me gusta">❤️</button>
+                <a href="#" target="_blank" rel="noopener noreferrer" class="link-btn" title="Sitio oficial de Murcia">🔗</a>
+              </div>
+            </div>
+          </div>
+          <div class="card-content">
+            <h2>Mateo (Leví)</h2>
+            <p>Una perspectiva detallada antes de su cambio de vida.</p>
+            <label class="toggle-action-label">
+              <input type="checkbox" class="permanent-toggle-input">
+              <span class="action-btn">Guardar en Tablero</span>
+            </label>
+          </div>
+        </article>
+</div>
+    </section>
+
+    <!-- SECCIÓN 2: MILAGROS -->
+    <section id="milagros" class="gallery-section">
+      <h2 class="section-title">Milagros y prodigios</h2>
+      <div class="section-grid">
+
+        <article class="card">
+          <div class="card-media">
+            <picture>
+              <source media="(max-width: 600px)" srcset="assets/img/hermanos-mobile.jpg">
+              <img src="assets/img/hermanos-desktop.jpg" alt="Pesca milagrosa" loading="lazy">
+            </picture>
+            <div class="overlay">
+              <div class="overlay-info">
+                <h3>Pesca Milagrosa</h3>
+                <p>Redes llenas de peces en las aguas de Galicia.</p>
+              </div>
+              <div class="overlay-actions">
+                <button class="like-btn" title="Me gusta" aria-label="Me gusta">❤️</button>
+                <a href="#" target="_blank" rel="noopener noreferrer" class="link-btn" title="Sitio oficial de Murcia">🔗</a>
+              </div>
+            </div>
+          </div>
+          <div class="card-content">
+            <h2>Pesca Milagrosa</h2>
+            <p>Abundancia e inicio del llamado en la barca.</p>
+            <label class="toggle-action-label">
+              <input type="checkbox" class="permanent-toggle-input">
+              <span class="action-btn">Guardar en Tablero</span>
+            </label>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">
+            <picture>
+              <source media="(max-width: 600px)" srcset="assets/img/milagro-mobile.jpg">
+              <img src="assets/img/milagro-desktop.jpg" alt="Multiplicación de panes y peces" loading="lazy">
+            </picture>
+            <div class="overlay">
+              <div class="overlay-info">
+                <h3>Multiplicación de Panes</h3>
+                <p>Providencia compartida con alegría en la huerta murciana.</p>
+              </div>
+              <div class="overlay-actions">
+                <button class="like-btn" title="Me gusta" aria-label="Me gusta">❤️</button>
+                <a href="#" target="_blank" rel="noopener noreferrer" class="link-btn" title="Sitio oficial de Murcia">🔗</a>
+              </div>
+            </div>
+          </div>
+          <div class="card-content">
+            <h2>Los Panes y Peces</h2>
+            <p>Providencia compartida con alegría en el campo.</p>
+            <label class="toggle-action-label">
+              <input type="checkbox" class="permanent-toggle-input">
+              <span class="action-btn">Guardar en Tablero</span>
+            </label>
+          </div>
+        </article>
+</div>
+    </section>
+
+    <!-- SECCIÓN 3: ENSEÑANZAS -->
+    <section id="ensenanzas" class="gallery-section">
+      <h2 class="section-title">Enseñanzas y sermones</h2>
+      <div class="section-grid">
+
+        <article class="card">
+          <div class="card-media">
+            <picture>
+              <source media="(max-width: 600px)" srcset="assets/img/colinas-galilea-mobile.jpg">
+              <img src="assets/img/colinas-galilea-desktop.jpg" alt="Sermón del Monte" loading="lazy">
+            </picture>
+            <div class="overlay">
+              <div class="overlay-info">
+                <h3>Sermón del Monte</h3>
+                <p>"Bienaventurados los mansos y limpios de corazón."</p>
+              </div>
+              <div class="overlay-actions">
+                <button class="like-btn" title="Me gusta" aria-label="Me gusta">❤️</button>
+                <a href="#" target="_blank" rel="noopener noreferrer" class="link-btn" title="Sitio oficial de Murcia">🔗</a>
+              </div>
+            </div>
+          </div>
+          <div class="card-content">
+            <h2>Las Bienaventuranzas</h2>
+            <p>Discurso sobre las colinas y montañas de la Región de Murcia.</p>
+            <label class="toggle-action-label">
+              <input type="checkbox" class="permanent-toggle-input">
+              <span class="action-btn">Guardar en Tablero</span>
+            </label>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">
+            <picture>
+              <source media="(max-width: 600px)" srcset="assets/img/la-ultima-cena-mobile.jpg">
+              <img src="assets/img/la-ultima-cena-desktop.jpeg" alt="La Última Cena en Murcia" loading="lazy">
+            </picture>
+            <div class="overlay">
+              <div class="overlay-info">
+                <h3>La Última Cena</h3>
+                <p>"Haced esto en memoria de mí."</p>
+              </div>
+              <div class="overlay-actions">
+                <button class="like-btn" title="Me gusta" aria-label="Me gusta">❤️</button>
+                <a href="#" target="_blank" rel="noopener noreferrer" class="link-btn" title="Sitio oficial de Murcia">🔗</a>
+              </div>
+            </div>
+          </div>
+          <div class="card-content">
+            <h2>La Última Cena</h2>
+            <p>Encuentro íntimo y mandamiento del amor fraterno en Murcia.</p>
+            <label class="toggle-action-label">
+              <input type="checkbox" class="permanent-toggle-input">
+              <span class="action-btn">Guardar en Tablero</span>
+            </label>
+          </div>
+        </article>
+</div>
+    </section>
+
+    <!-- SECCIÓN 4: GALILEA Y JUDEA -->
+    <section id="lugares" class="gallery-section">
+      <h2 class="section-title">Galilea y Judea</h2>
+      <div class="section-grid">
+
+        <article class="card">
+          <div class="card-media">
+            <picture>
+              <source media="(max-width: 600px)" srcset="assets/img/bautismo-mobile.jpg">
+              <img src="assets/img/bautismo-desktop.jpeg" alt="Río Jordán" loading="lazy">
+            </picture>
+            <div class="overlay">
+              <div class="overlay-info">
+                <h3>Río Jordán</h3>
+                <p>Lugar sagrado del bautismo en las aguas del Jordán.</p>
+              </div>
+              <div class="overlay-actions">
+                <button class="like-btn" title="Me gusta" aria-label="Me gusta">❤️</button>
+                <a href="#" target="_blank" rel="noopener noreferrer" class="link-btn" title="Sitio oficial de Murcia">🔗</a>
+              </div>
+            </div>
+          </div>
+          <div class="card-content">
+            <h2>Aguas del Jordán</h2>
+            <p>Lugar de encuentro con Juan el Bautista.</p>
+            <label class="toggle-action-label">
+              <input type="checkbox" class="permanent-toggle-input">
+              <span class="action-btn">Guardar en Tablero</span>
+            </label>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">
+            <picture>
+              <source media="(max-width: 600px)" srcset="assets/img/jesus-hacia-jerusalen-mobile.jpg">
+              <img src="assets/img/jesus-hacia-jerusalen-desktop" alt="Camino a Jerusalén" loading="lazy">
+            </picture>
+            <div class="overlay">
+              <div class="overlay-info">
+                <h3>Camino a Jerusalén</h3>
+                <p>Travesía a través de los caminos de Judea.</p>
+              </div>
+              <div class="overlay-actions">
+                <button class="like-btn" title="Me gusta" aria-label="Me gusta">❤️</button>
+                <a href="#" target="_blank" rel="noopener noreferrer" class="link-btn" title="Sitio oficial de Murcia">🔗</a>
+              </div>
+            </div>
+          </div>
+          <div class="card-content">
+            <h2>Caminos de Judea</h2>
+            <p>Recorrido por los paisajes desérticos y poblados de Judea.</p>
+            <label class="toggle-action-label">
+              <input type="checkbox" class="permanent-toggle-input">
+              <span class="action-btn">Guardar en Tablero</span>
+            </label>
+          </div>
+        </article>
+</div>
+    </section>
+
+  </main>
+
+  <!-- PIE DE PÁGINA (Requisito A) -->
+  <footer class="main-footer">
+    <p>&copy; 2026 MurciaGram – Edición Especial Patrimonio de la Región de Murcia.</p>
+    <p>Proyecto maquetado con HTML5 semántico y CSS3 puro para dispositivos móviles y escritorio.</p>
+    <p><a href="https://www.cm.es" target="_blank" rel="noopener noreferrer">Consejería de Turismo Región de Murcia</a></p>
+  </footer>
+
+</body>
+</html>

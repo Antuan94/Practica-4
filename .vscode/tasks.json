@@ -1,0 +1,15 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Optimizar Imágenes (ImageMagick)",
+      "type": "shell",
+      "command": "mkdir -p assets/img && for img in assets/raw/*.{jpg,jpeg,png}; do filename=$(basename \"$img\"); ext=\"${filename##*.}\"; name=\"${filename%.*}\"; magick \"$img\" -resize 400x \"assets/img/${name}-mobile.${ext}\"; magick \"$img\" -resize 1000x \"assets/img/${name}-desktop.${ext}\"; done",
+      "problemMatcher": [],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    }
+  ]
+}
